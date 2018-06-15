@@ -47,4 +47,7 @@ Một khi D high có thể dẫn đến sự bất ổn và tạo ra dao động
 
 
 
+[![Plasmatree PID Analyzer | SETUP & TUNING A QUAD ](
+https://img.youtube.com/vi/VNNf2LJEhHo/0.jpg)](https://www.youtube.com/watch?v=VNNf2LJEhHo "Plasmatree PID Analyzer | SETUP & TUNING A QUAD")
+
 
