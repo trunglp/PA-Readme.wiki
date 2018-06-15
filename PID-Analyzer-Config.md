@@ -1,4 +1,4 @@
-PID-Analyzer là một công cụ để tinh chỉnh PID dựa trên log (blackbox) 
+PID-Analyzer là một công cụ để phân tích nhằm tinh chỉnh PID dựa trên log (blackbox) 
 
 Các thông số PID trong betaflight được cấu hình trong firmware, nó chịu ảnh hưởng vật lý bởi (motor, cánh, Pin, cách thiết kế, phân bố khối lượng,....) và chịu tác động ảnh hưởng từ gyro và bộ lọc. Khi chúng ta thay đổi  (motor, cánh, Pin, cách thiết kế, phân bố khối lượng,....) nó sẽ chịu ảnh hưởng đến các hành vi của máy bay.
 
