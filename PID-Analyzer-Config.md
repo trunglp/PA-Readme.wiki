@@ -28,3 +28,18 @@ Thiết lập các thống số cài đặt ban đầu là:
 1. dynamic_filter = ON
 
 Các thiết lập thông số bên trên để ngăn chặn bất kỳ các sửa đổi liên quan đến đầu vào của tham số PID. Tuy nhiên, tôi khuyến khích bạn nên thay đổi các giá trị này sau khi chúng ta đã tìm được PID hợp lý
+
+Sự ảnh hưởng của P
+
+P là tỉ lệ độ lợi của bộ điều khiển. Tăng P làm cho bộ điều khiển phản ứng nhanh hơn, nhưng có thể dẫn đến dao động không mong muốn. Một cạnh xác định bởi một vượt qua tối thiểu thường là thuận lợi so với một hội tụ mịn. Nó liên quan đến một phản ứng nhanh hơn và được xác định hơn của quad ("bị khóa trong 
+
+P is the proportional gain of the controller. Increasing it makes the controller react faster, but can lead to unwanted oscillations and over shoot. A defined edge by a minimal overshoot is often favourable compared to a smooth converging one. It relates to a faster and more defined reaction of the quad (‘locked in’-feeling) and leaves less work for the I-term to do.
+
+![influence p](https://user-images.githubusercontent.com/38026441/41448559-77965cba-7085-11e8-92d4-7962bd887312.png)
+
+![influence d](https://user-images.githubusercontent.com/38026441/41448560-79ec7a80-7085-11e8-9241-d9147cf69776.png)
+
+
+
+
+
