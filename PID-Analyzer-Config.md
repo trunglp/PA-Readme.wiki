@@ -14,18 +14,18 @@ Các thông số PID trong betaflight được cấu hình trong firmware, nó c
 
 Thiết lập các thống số cài đặt ban đầu là:
 
-1. Thiết lập các bộ lọc để loại bỏ noise (có rất nhiều nội dung về chủ đề này trên internet, hãy tìm hiểu và nghiên cứu trên kênh youtube của **Joshua Bardwell**)
-1. D-setpoint weight = 0
-1. D-setpoint transition = 0.25
-1. TPA = 0
-1. V-Bat PID compensation = ON
-1. Anti_gravity = OFF
-1. D-Term lowpass filter = PT1
-1. Enable Gyro notch filter 1, Enable Gyro notch filter 2, Enable D-term notch filter = OFF
-1. set debug_mode = notch  (BF 3.4  change set debug_mode = gyro_scaled)
-1. Set 8k/8k
-1. set blackbox = 4K
-1. dynamic_filter = ON
+**1. Thiết lập các bộ lọc để loại bỏ noise (có rất nhiều nội dung về chủ đề này trên internet, hãy tìm hiểu và nghiên cứu trên kênh youtube của **Joshua Bardwell**)**
+**1. D-setpoint weight = 0**
+**1. D-setpoint transition = 0.25**
+**1. TPA = 0**
+**1. V-Bat PID compensation = ON**
+**1. Anti_gravity = OFF**
+**1. D-Term lowpass filter = PT1**
+**1. Enable Gyro notch filter 1, Enable Gyro notch filter 2, Enable D-term notch filter = OFF**
+**1. set debug_mode = notch  (BF 3.4  change set debug_mode = gyro_scaled)**
+**1. Set 8k/8k**
+**1. set blackbox = 4K**
+**1. dynamic_filter = ON**
 
 Các thiết lập thông số bên trên để ngăn chặn bất kỳ các sửa đổi liên quan đến đầu vào của tham số PID. Tuy nhiên, tôi khuyến khích bạn nên thay đổi các giá trị này sau khi chúng ta đã tìm được PID hợp lý
 
@@ -35,7 +35,7 @@ P là tỉ lệ độ lợi của bộ điều khiển. Tăng P làm cho bộ đ
 
 ![influence p](https://user-images.githubusercontent.com/38026441/41448559-77965cba-7085-11e8-92d4-7962bd887312.png)
 
-**Sự ảnh hưởng của D (tên chính xác là ‘đạo hàm’)**
+**Sự ảnh hưởng của D (tên chính xác là đạo hàm)**
 
 D là thông số phản diện đối với P. Thường được gọi là "giảm xóc" giảm sai lệch (D làm việc trong phạm vi nhất định của P). Nó hoạt động trên tỷ lệ thay đổi (là đạo hàm) của P. Do đó chống lại sự thay đổi nhanh được tạo ra từ một P high.
 
