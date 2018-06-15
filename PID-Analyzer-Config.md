@@ -21,6 +21,7 @@ Thiết lập các thống số cài đặt ban đầu là:
 1. V-Bat PID compensation = ON
 1. Anti_gravity = OFF
 1. D-Term lowpass filter = PT1
-2. Enable Gyro notch filter 1, Enable Gyro notch filter 2, Enable D-term notch filter = OFF
+1. Enable Gyro notch filter 1, Enable Gyro notch filter 2, Enable D-term notch filter = OFF
+1. set debug_mode = notch  (BF 3.4  change set debug_mode = gyro_scaled)
 
-Các thiết lập thông số bên trên để ngăn cấm bất kỳ các tác động sửa đổi nào liên quan đến đầu vào của tham số PID.   Tuy nhiên, tôi khuyến khích bạn nên thay đổi các giá trị này sau khi chúng ta đã tìm được PID hợp lý
+Các thiết lập thông số bên trên để ngăn chặn bất kỳ các sửa đổi liên quan đến đầu vào của tham số PID. Tuy nhiên, tôi khuyến khích bạn nên thay đổi các giá trị này sau khi chúng ta đã tìm được PID hợp lý
