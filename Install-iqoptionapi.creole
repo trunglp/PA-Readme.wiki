@@ -1,0 +1,4 @@
+# apt-get install git
+# git clone https://github.com/n1nj4z33/iqoptionapi.git
+# apt-get install python-pip
+# pip install iqoptionapi
