@@ -2,3 +2,11 @@
 # git clone https://github.com/n1nj4z33/iqoptionapi.git
 # apt-get install python-pip
 # pip install iqoptionapi
+
+Cài thêm các gói để chạy
+
+# pip install pylint
+# pip install requests
+# pip installwebsocket-client
+
+# pid install --upgrade requests
