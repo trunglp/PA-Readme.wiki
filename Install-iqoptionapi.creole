@@ -7,6 +7,6 @@ Cài thêm các gói để chạy
 
 # pip install pylint
 # pip install requests
-# pip installwebsocket-client
+# pip install websocket-client
 
-# pid install --upgrade requests
+# pip install --upgrade requests
