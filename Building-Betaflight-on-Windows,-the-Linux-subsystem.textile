@@ -6,3 +6,11 @@ git clone https://www.github.com/betaflight/betaflight
 sudo apt install build-essential
 make arm_sdk_install
 make OMNIBUS
+=====================================
+Build on macos
+brew tap PX4/homebrew-px4
+brew update
+brew install gcc-arm-none-eabi
+git clone https://www.github.com/betaflight/betaflight
+make arm_sdk_install
+make OMNIBUS
