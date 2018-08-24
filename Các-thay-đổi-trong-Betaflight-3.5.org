@@ -1,4 +1,4 @@
-* *Giới thiệu Betaflight 3.5 :*
+* Giới thiệu Betaflight 3.5 :
 
 - Bổ sung mới "Feed Forward" của PID => ký hiệu là F
 - Cải tiến "Anti Gravity"
@@ -20,8 +20,8 @@ Phiên bản betaflight thích hợp với  "Configurator 10.4" và "Log Viewer 
 
 - cài đặt trọng số "D weight" , bao gồm các thay đổi thông qua OSD or Lua, sẽ bị bỏ qua.
 
-* *Chào tạm biệt "D Setpoint Weight"*
-* *Xin chào tính năng mới  "Feed Forward!"*
+**Chào tạm biệt "D Setpoint Weight"**
+Xin chào tính năng mới  "Feed Forward!"
 
 Đây có lẽ là sự thay đổi lớn nhất trong những năm gần đây: *Không có  D Setpoint Weight.*
 
@@ -63,26 +63,25 @@ Mặc định giá trị FF = 60  =>  giá trị 'mid-range' .
 Typically an FF value around 100 is a reasonable amount for a responsive race oriented quad.
 Thông thường giá trị FF khoảng 100 là một một giá trị hợp lý cho một quad racing 
 
-Phản hồi của quad phụ thuộc vào "stick input"* trên cả 2 giá trị  P ​​và FF*. nếu bạn muốn "stick input" phản ứng nhanh bằng việc = > tăng P hoặc FF.  Nhưng việc tăng FF sẽ là một cách thay đổi tốt hơn tăng P  => để đạt được sự phản ứng stick input
+Phản hồi của quad phụ thuộc vào "stick input"  **trên cả 2 giá trị  P ​​và FF. * nếu bạn muốn "stick input" phản ứng nhanh bằng việc = > tăng P hoặc FF.  Nhưng việc tăng FF sẽ là một cách thay đổi tốt hơn tăng P  => để đạt được sự phản ứng stick input
 
 
-Feed Forward on Yaw
+* Feed Forward on Yaw
 
-Yaw performance has historically been weaker than pitch and roll, leading people to run high levels of yaw P, leading to noise and wobble on yaw, overshoot and bounce back.
+Phiên bản 3,5  yaw phản hồi và đáp ứng chính xác trên pitch and roll.
+Giá trị mặc định FF là 60 trên Yaw  => Y/c FF phải trên 50 trên các quad
 
-Not any more! In 3.5, yaw will typically be just as responsive and precise as pitch and roll.
+P không cần thiết phải lớn hơn 40-60 để đáp ứng tuyệt vời, trong thực tế nếu set giá trị P thấp sẽ làm giảm tiếng ồn, và nẩy lên trở lại (noise and bounce back)  => trên trục yaw 
 
-At least 50 of FF on yaw is recommended on all quads. The default is 60.
+Thực sự  khi set yaw cao và nó hoạt động tốt trên hầu hết các quad, và kỳ lạ  là nó làm giảm  nẩy lên "bounce back", khi kết hợp với yaw feed forward
 
-P should not need to be more than 40-60 for great yaw responsiveness, in fact lower P reduces yaw noise and bounce back.
+Với những thay đổi đó, sự phản hồi của yaw là tốt, hoặc tốt hơn, so với pitch and roll,
 
-Really high yaw I works great on most quads, and (strangely enough) actually reduces bounce back, when combined with yaw feed forward.
+Với Feed Forward và high  I của yaw, "bounce back" giảm đáng kể , và không cần phải set iTerm_Relax trên các thiết lập này.
 
-With those changes, yaw responsiveness will be as good, or better, than pitch and roll. With Feed Forward and high I on yaw, bounce back will be minimal, and there is no need to run iTerm_Relax on these settings.
+Kinh nghiệm set Yaw D. => mặc định không cần thiết set yaw D, có thể sử dụng trên tricopters.
 
-** Yaw D is experimental. For normal quads, do not add any D to yaw, or you'll likely get mad yaw oscillation.** Yaw D may be useful for tricopters.
-
-These are the yaw related values I'd personally recommend for a typical quad:
+Một quad điển hình:
 
 set iterm_relax = RP
 set p_yaw = 40
@@ -90,7 +89,7 @@ set i_yaw = 120
 set d_yaw = 0
 set f_yaw = 100
 
-Smoother Anti_Gravity
+* Smoother Anti_Gravity
 
 Quadcopters, particularly battery on the bottom designs, tend to pitch their nose up and down in forward flight when the throttle is moved up and down quickly.
 
@@ -105,7 +104,7 @@ The overall strength of the effect can be altered by increasing or decreasing th
 Note: When chopping throttle hard to zero, inflow to the props can get reversed, causing marked pitch and roll instability, so don't expect the quad to stay rock solid under those conditions.
 
 The old method can be selected by choosing set anti_gravity_mode = STEP.
-Dynamic Notch Filter tuning
+* Dynamic Notch Filter tuning
 
 The Dynamic Notch has been a vital factor in effective noise management.
 
