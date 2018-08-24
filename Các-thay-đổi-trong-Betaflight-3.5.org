@@ -46,20 +46,26 @@ Ví dụ, nếu D của bạn là 26, và trọng lượng D của bạn trượ
 Nếu D của bạn là 52, và  "D weight" là 100 =>  FF là 200 trên mỗi trục trục đó. Yaw FF được bao phủ trên trục xuống.
 FF= (52/26) * 100 = 200 
 
+* Các hành vi của Feed Forward 
 
-You may have to update your transition value manually also, but the units, and behaviour, are the same.
 
-Feed Forward provides 'dynamic stick boost' or 'dynamic stick responsiveness'. It pushes the quad quicker into turns when the sticks are moved quickly. With Feed Forward, the faster the sticks are moved, the bigger the push. And it doesn't wait for any error to develop, the response is instantaneous.
 
-The Feed Forward effect is attenuated around centre sticks by the transition parameter, so the quad can be made more damped (less twitchy) around centre for freestyle type flying by setting transition to 0.5 or 0.1 as usual, but for racing and for direct responses it's best to leave transition at 0.
+Feed Forward cung cấp 'dynamic stick boost' or 'dynamic stick responsiveness'. 
+Nó đẩy quad nhanh hơn khi gậy được di chuyển một cách nhanh chóng. Với Feed Forward, các thanh càng được di chuyển càng nhanh thì lực đẩy càng lớn. Và nó không chờ đợi sẽ phản ứng nhanh tức thời.
 
-Zero Feed Forward allows D to dampen the quad all the time, even when the quad is instructed to turn quickly. Too much Feed Forward may make the quad too twitchy, and may cause overshoot.
+Hiệu ứng Feed Forward bị suy yếu xung quanh centre sticks bởi thông số transition, vì vậy quad có thể giảm  co giật  xung quanh centre sticks bằng cách thiết lập transition thành 0.5 hoặc 0.1, nhưng để đua muốn phản ứng tức thời thì nên set transition ở mức 0.
 
-The default FF values of 60 are 'mid-range' values.
+Nếu set Feed Forward quá ít hoặc bằng 0 =>  sẽ làm quad không thể di chuyển  ngay cả khi bạn ra lệnh nó bay nhanh chóng. 
+Nhưng nếu set quá nhiều "Feed Forward"  có thể làm cho quad bị co giật (twitchy), và có thể gây ra overshoot.
+
+Mặc định giá trị FF = 60  =>  giá trị 'mid-range' .
 
 Typically an FF value around 100 is a reasonable amount for a responsive race oriented quad.
+Thông thường giá trị FF khoảng 100 là một một giá trị hợp lý cho một quad racing 
 
-Overall responsiveness to stick input depends on both P and FF. It is no longer necessary, or desirable, to keep increasing P to improve transient stick responsiveness. Adding FF is a much better way to achieve stick responsiveness than adding P.
+Phản hồi của quad phụ thuộc vào "stick input"* trên cả 2 giá trị  P ​​và FF*. nếu bạn muốn "stick input" phản ứng nhanh bằng việc = > tăng P hoặc FF.  Nhưng việc tăng FF sẽ là một cách thay đổi tốt hơn tăng P  => để đạt được sự phản ứng stick input
+
+
 Feed Forward on Yaw
 
 Yaw performance has historically been weaker than pitch and roll, leading people to run high levels of yaw P, leading to noise and wobble on yaw, overshoot and bounce back.
