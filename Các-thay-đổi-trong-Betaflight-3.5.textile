@@ -1,4 +1,4 @@
-*Giới thiệu Betaflight 3.5 :*
+* *Giới thiệu Betaflight 3.5 :*
 
 - Bổ sung mới "Feed Forward" của PID => ký hiệu là F
 - Cải tiến "Anti Gravity"
@@ -20,23 +20,32 @@ Phiên bản betaflight thích hợp với  "Configurator 10.4" và "Log Viewer 
 
 - cài đặt trọng số "D weight" , bao gồm các thay đổi thông qua OSD or Lua, sẽ bị bỏ qua.
 
-*Chào tạm biệt "D Setpoint Weight"*
-*Xin chào tính năng mới  "Feed Forward!"*
+* *Chào tạm biệt "D Setpoint Weight"*
+* *Xin chào tính năng mới  "Feed Forward!"*
 
-This is perhaps the biggest change in recent years: No more D Setpoint Weight.
+Đây có lẽ là sự thay đổi lớn nhất trong những năm gần đây: *Không có  D Setpoint Weight.*
 
-Feed Forward now takes over the role of D setpoint weight, and can be configured independently for each axis (pitch, roll and yaw).
+Feed Forward *bây giờ chiếm vai trò của trọng số điểm đặt D*, và có thể được cấu hình độc lập cho mỗi trục (pitch, roll and yaw).
 
-set f_pitch = 60,
-set f_roll = 60,
-set f_yaw = 60,
+set f_pitch = 60
+set f_roll = 60
+set f_yaw = 60
 Allowed range: 0 - 2000
 
-The default values (60) for FF are comparable to the previous 3.4 defaults.
+Giá trị mặc định (60) cho FF có thể so sánh với giá trị mặc định trước đó là 3.4.
+**LƯU Ý: Cấu hình cài đặt D weight cũ của bạn sẽ bị mất, trong mỗi profile  PID, khi updating từ các phiên bản trước.**
 
-NOTE: Your old D weight settings will be lost, in each PID profile, on updating from previous versions.
+Cách tính Feed Forward giống như phương pháp D cũ,  
+FF =  (D / 26) * D_Weight 
 
-To start using 3.5 with exactly the same Feed Forward behaviour as you had with the old D weight method, calculate FF as (D/26)*D_Weight, where D is your PID 'D' value, and D_Weight is 100 times your D_Weight slider value, or your exact dterm_setpoint_weight value from the CLI. For example, if your D was 26, and your D weight slider was 1.0, the equivalent FF would be 100. If your D was 52, and D weight was 100, an FF of 200 would fly the same on that axis. Yaw FF is covered further down.
+trong đó D là giá trị PID 'D', và D_Weight là khoảng gấp 100 lần thanh trượt D_Weight của bạn giá trị 
+hoặc gán chính xác giá trị dterm_setpoint_weight từ CLI.
+
+Ví dụ, nếu D của bạn là 26, và trọng lượng D của bạn trượt là 1.0, => FF tương đương sẽ là 100. 
+
+Nếu D của bạn là 52, và  "D weight" là 100 =>  FF là 200 trên mỗi trục trục đó. Yaw FF được bao phủ trên trục xuống.
+FF= (52/26) * 100 = 200 
+
 
 You may have to update your transition value manually also, but the units, and behaviour, are the same.
 
