@@ -36,9 +36,9 @@ Giá trị mặc định (60) cho FF có thể so sánh với giá trị mặc �
 **LƯU Ý: Cấu hình cài đặt D weight cũ của bạn sẽ bị mất, trong mỗi profile  PID, khi updating từ các phiên bản trước.**
 
 Cách tính Feed Forward giống như phương pháp D cũ,  
-FF =  (D / 26) * D_Weight 
+* FF =  (D / 26) * D_Weight 
 
-trong đó D là giá trị PID 'D', và D_Weight là khoảng gấp 100 lần thanh trượt D_Weight của bạn giá trị 
+trong đó D là giá trị PID 'D' , và D_Weight là giá trị thanh trược đơn vị (100 lần)   
 hoặc gán chính xác giá trị dterm_setpoint_weight từ CLI.
 
 Ví dụ, nếu D của bạn là 26, và trọng lượng D của bạn trượt là 1.0, => FF tương đương sẽ là 100. 
