@@ -62,7 +62,7 @@ Mặc định giá trị FF = 60  =>  giá trị 'mid-range' .
 
 Thông thường giá trị FF khoảng 100 là một một giá trị hợp lý cho một quad racing 
 
-Phản hồi của quad phụ thuộc vào "stick input"  **trên cả 2 giá trị  P ​​và FF. * nếu bạn muốn "stick input" phản ứng nhanh bằng việc = > tăng P hoặc FF.  Nhưng việc tăng FF sẽ là một cách thay đổi tốt hơn tăng P  => để đạt được sự phản ứng stick input
+*Phản hồi của quad phụ thuộc vào "stick input"  trên cả 2 giá trị  P ​​và FF.* nếu bạn muốn "stick input" phản ứng nhanh bằng việc = > tăng P hoặc FF.  Nhưng việc tăng FF sẽ là một cách thay đổi tốt hơn tăng P  => để đạt được sự phản ứng stick input
 
 * Feed Forward on Yaw
 
@@ -89,21 +89,22 @@ set f_yaw = 100
 #+END_EXAMPLE
 
 
-* Smoother Anti_Gravity
+* Smoother Anti_Gravity (chống trọng lực)
 
-Quadcopters, particularly battery on the bottom designs, tend to pitch their nose up and down in forward flight when the throttle is moved up and down quickly.
+Quadcopters, đặc biệt là pin trên các thiết kế ở dưới đây, có xu hướng pitch mũi lên và xuống (nose up and down ) trong chuyến bay về phía trước khi ga được di chuyển lên và xuống một cách nhanh chóng.
 
-Before 3.5, Anti_Gravity used an 'all or none' method. Each time a new throttle value arrived, if that step change in throttle exceeded the threshold value, I was multiplied by the Anti_Gravity_Gain amount. But if the next step was just less than the threshold, nothing would happen.
+Trước phiên bản 3.5, Anti_Gravity sử dụng phương pháp 'tất cả hoặc không'. Mỗi lần có một giá trị ga mới đến, nếu bước thay đổi ga vượt quá giá trị ngưỡng(threshold), tôi đã nhân nó với lượng Anti_Gravity_Gain. Nhưng nếu bước tiếp theo chỉ nhỏ hơn ngưỡng (threshold), => không có gì xảy ra cả. 
 
-Because the time intervals between RC steps vary significantly from radio to radio, the throttle change amount per step could change a lot. Hence it was a bit of a lottery as to whether or not the anti-gravity effect actually worked or not.
+Bởi vì khoảng thời gian giữa các bước => RC thay đổi đáng kể từ radio đến radio, số lượng thay đổi ga mỗi bước có thể thay đổi rất nhiều. Do đó nó là một chút ngẩu nhiên cho hiệu ứng anti-gravity để làm việc hiệu quả or không.
 
-The new default set anti_gravity_mode = SMOOTH mode increases I in smooth proportion to the rate of change of throttle. There are no sudden steps and no threshold values to worry about - the old threshold is ignored.
+Giá trị mặc định *set anti_gravity_mode = SMOOTH* mode => Nó sẽ tăng I theo tỷ lệ thuận với tỷ lệ thay đổi của ga. Không có các bước đột ngột và không có giá trị threshold  phải lo lắng - threshold cũ bị bỏ qua.
 
-The overall strength of the effect can be altered by increasing or decreasing the anti_gravity_gain parameter. Your old values should be a good starting point, but the default of 5000 is recommended.
+Sức mạnh tổng thể được tính bằng cách thay đổi  tăng hoặc giảm tham số anti_gravity_gain. 
+Trước đó giá trị cũ được tính là điểm bắt đầu tốt (starting point), 
+Khuyến khích mặc định là 5000.
 
-Note: When chopping throttle hard to zero, inflow to the props can get reversed, causing marked pitch and roll instability, so don't expect the quad to stay rock solid under those conditions.
+Bạn cũng có thể sử dụng phương pháp cũ bằng cách set anti_gravity_mode = STEP.
 
-The old method can be selected by choosing set anti_gravity_mode = STEP.
 * Dynamic Notch Filter tuning
 
 The Dynamic Notch has been a vital factor in effective noise management.
