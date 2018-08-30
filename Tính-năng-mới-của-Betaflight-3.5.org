@@ -51,7 +51,7 @@ FF= (52/26) * 100 = 200
 * Các hành vi của Feed Forward 
 
 Feed Forward cung cấp 'dynamic stick boost' or 'dynamic stick responsiveness'. 
-Nó đẩy quad nhanh hơn khi gậy được di chuyển một cách nhanh chóng. Với Feed Forward, các thanh càng được di chuyển càng nhanh thì lực đẩy càng lớn. Và nó không chờ đợi sẽ phản ứng nhanh tức thời.
+*Nó đẩy quad nhanh hơn khi gậy được di chuyển một cách nhanh chóng. Với Feed Forward, các thanh càng được di chuyển càng nhanh thì lực đẩy càng lớn. Và nó không chờ đợi sẽ phản ứng nhanh tức thời.*
 
 Hiệu ứng Feed Forward bị suy yếu xung quanh centre sticks bởi thông số transition, vì vậy quad có thể giảm  co giật  xung quanh centre sticks bằng cách thiết lập transition thành 0.5 hoặc 0.1, nhưng để đua muốn phản ứng tức thời thì nên set transition ở mức 0.
 
