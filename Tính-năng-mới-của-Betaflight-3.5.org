@@ -10,7 +10,7 @@ Trong bài viết này sẽ đề cập đến những thay đổi sau:
  - Cải thiện các mũi (nose up/down wobble) lắc lư khi thay đổi ga nhanh. 
  - Cho phép tập trung chỉnh sửa tiếng ồn 
 
-Phiên bản betaflight thích hợp với  "Configurator 10.4" và "Log Viewer 3.2 or higher"
+Phiên bản betaflight thích hợp với  "*Configurator 10.4*" và "*Log Viewer 3.2 or higher*"
 
 - Nếu bạn đã tùy chỉnh "D weight and transition", Các độ nhạy trên stick inputs  => có thể khác nhau. Bạn cần phải thay đổi giá trị "Feed Forward" và "Feed Forward Transition" để đối chiếu với cấu hình củ phiên bản của betaflight
 
@@ -20,17 +20,19 @@ Phiên bản betaflight thích hợp với  "Configurator 10.4" và "Log Viewer 
 
 - cài đặt trọng số "D weight" , bao gồm các thay đổi thông qua OSD or Lua, sẽ bị bỏ qua.
 
-**Chào tạm biệt "D Setpoint Weight"**
-Xin chào tính năng mới  "Feed Forward!"
+** Chào tạm biệt "D Setpoint Weight"
+** Xin chào tính năng mới  "Feed Forward!"
 
 Đây có lẽ là sự thay đổi lớn nhất trong những năm gần đây: *Không có  D Setpoint Weight.*
 
 Feed Forward *bây giờ chiếm vai trò của trọng số điểm đặt D*, và có thể được cấu hình độc lập cho mỗi trục (pitch, roll and yaw).
 
-set f_pitch = 60
+#+BEGIN_EXAMPLE
+set f_pitch = 60  
 set f_roll = 60
 set f_yaw = 60
 Allowed range: 0 - 2000
+#+END_EXAMPLE
 
 Giá trị mặc định (60) cho FF có thể so sánh với giá trị mặc định trước đó là 3.4.
 **LƯU Ý: Cấu hình cài đặt D weight cũ của bạn sẽ bị mất, trong mỗi profile  PID, khi updating từ các phiên bản trước.**
@@ -48,8 +50,6 @@ FF= (52/26) * 100 = 200
 
 * Các hành vi của Feed Forward 
 
-
-
 Feed Forward cung cấp 'dynamic stick boost' or 'dynamic stick responsiveness'. 
 Nó đẩy quad nhanh hơn khi gậy được di chuyển một cách nhanh chóng. Với Feed Forward, các thanh càng được di chuyển càng nhanh thì lực đẩy càng lớn. Và nó không chờ đợi sẽ phản ứng nhanh tức thời.
 
@@ -60,11 +60,9 @@ Nhưng nếu set quá nhiều "Feed Forward"  có thể làm cho quad bị co gi
 
 Mặc định giá trị FF = 60  =>  giá trị 'mid-range' .
 
-Typically an FF value around 100 is a reasonable amount for a responsive race oriented quad.
 Thông thường giá trị FF khoảng 100 là một một giá trị hợp lý cho một quad racing 
 
 Phản hồi của quad phụ thuộc vào "stick input"  **trên cả 2 giá trị  P ​​và FF. * nếu bạn muốn "stick input" phản ứng nhanh bằng việc = > tăng P hoặc FF.  Nhưng việc tăng FF sẽ là một cách thay đổi tốt hơn tăng P  => để đạt được sự phản ứng stick input
-
 
 * Feed Forward on Yaw
 
@@ -82,12 +80,14 @@ Với Feed Forward và high  I của yaw, "bounce back" giảm đáng kể , và
 Kinh nghiệm set Yaw D. => mặc định không cần thiết set yaw D, có thể sử dụng trên tricopters.
 
 Một quad điển hình:
-
+#+BEGIN_EXAMPLE
 set iterm_relax = RP
 set p_yaw = 40
 set i_yaw = 120
 set d_yaw = 0
 set f_yaw = 100
+#+END_EXAMPLE
+
 
 * Smoother Anti_Gravity
 
