@@ -107,66 +107,64 @@ Bạn cũng có thể sử dụng phương pháp cũ bằng cách set anti_gravi
 
 * Dynamic Notch Filter tuning
 
-The Dynamic Notch has been a vital factor in effective noise management.
+Dynamic Notch là một yếu tố quan trọng trong quản lý tiếng ồn (noise ) hiệu quả.
 
-3.5 improves the algorithms and allows tuning via the CLI. Appropriate changes can, on many setups, result in less delay and/or even better noise control.
+Phiên bản 3.5 cải thiện các thuật toán và cho phép điều chỉnh thông qua CLI., nhằm ít trì hoãn và kiểm soát tiếng ồn tốt hơn
 
-Using the defaults preserves the old behaviour.
+Sử dụng các giá trị mặc định vẫn giữ nguyên hành vi cũ.
 
-Quadcopters with relatively stiff frames, good motors and new props typically have a clean noise profile, apart from one noise peak that increases as the motor noise goes up.
 
-On these quads, the old dynamic notch code tended to go too low during high throttle periods, adding significantly to delay without removing the noise.
+giá trị  dyn_notch_quality trong CLI là đặt "độ rộng" của bộ lọc notch => được phép di chuyển. Về mặt kỹ thuật, điều này chính là đặt giá trị đầu vào của hệ số bộ lọc Q.
 
-For noisy quads, the old dynamic notch ended up staying tightly in a range between 200 and 300Hz, acting more like a fixed notch.
+Giá trị cũ của dynamic notch Q và giá trị default hiện tại là 70 
 
-The code was changed to:
+Điều này nhằm giúp hạn chế phạm vi chuyển động của dải băng thông, thường là từ 240 đến 300 Hz.
 
-    operate on post-filter, post-notch input data, so that if you added a notch, the dynamic would not end up on the same point
-    ignore low frequency inputs that sometimes pushed it too low
-    better track peaks
-    go up to the highest value if there was no peak, to minimise delay
-    allow the user to configure the quality factor so that it could to track a wider range of input data
-    allow the user to set how wide the notch would be, narrower causing less delay.
+nếu set dyn_notch_quality = 5  nó sẽ mở băng thông lên đến khoảng từ 150 đến 600Hz. Điều này hoạt động thực sự tốt trên quads sạch với một đỉnh cao liên quan đến tốc độ động cơ được xác định chi phối mà chạy lên đến 600Hz.
 
-IMPORTANT NOTE: Noisy quads with warm motors should be left at the defaults.
-Tuning the dynamic filter - for clean quads
+dyn_notch_width_percent => đặt độ rộng của dynamic notch. Nếu được đặt thành 20, có nghĩa là điểm nhấn sẽ là +/- 20% ở tần số trung tâm. Nếu ta set tần số trung tâm = 300, thì một một góc rộng 20% sẽ bao phủ phạm vi từ 240 đến 360.
+(300 x 0.2 = 60)
 
-dyn_notch_quality is the CLI value that sets how widely the notch filter is allowed to move. Technically, this sets the Q factor of the input bandpass filter.
+*Giá trị mặc định hiện tại là 50%,* đó là khoảng độ rộng của bộ lọc động cũ. Giá trị này càng cao sẽ gây ra một notch rộng, dẫn đến việc gây ra nhiều chậm trễ
 
-The old dynamic notch Q factor, and the current default, was 70. This restricted the range of movement of the dynamic to relatively narrow band, typically between 240 and 300 Hz. Setting dyn_notch_quality to 5 opens the bandwidth up to a range between 150 and 600Hz. This works really well on clean quads with a dominant well defined motor speed related peak that runs up to 600Hz.
+Trên một quad sạch ít noise => bạn có thể set giá trị này khoảng 20%
 
-dyn_notch_width_percent sets how wide the dynamic notch will be. If set to 20, the notch will be +/- 20% of center frequency. If the algorithm would have set centre frequency to 300, a 20% wide notch would cover the range 240 to 360.
-
-The current default is 50%, which is about how wide the old dynamic filter was. Given the typical centre values of the old filter, this resulted in a wide notch, which caused meaningful additional delay.
-
-On clean quads, the dynamic can be narrowed to say 20% and still work really well.
 
 For medium clean quads, try:
 
+#+BEGIN_EXAMPLE
 set dyn_notch_quality = 15
 set dyn_notch_width_percent = 30
+#+END_EXAMPLE
 
 For really clean quads, try:
 
+#+BEGIN_EXAMPLE
 set dyn_notch_quality = 5
 set dyn_notch_width_percent = 20
+#+END_EXAMPLE
 
 To see what the centre frequency of the notch is doing on each axis in blackbox, and log raw gyro:
+Để biết được tần số trung tâm (centre frequenc) của notch đang hoạt động trên mỗi trục trong blackbox và log raw gyro:
 
-set debug_mode = FFT_FREQ
+*set debug_mode = FFT_FREQ*
 
-More detail about Feed Forward in 3.5
 
-Prior to 3.5, the feed forward factor was included within the D calculation, and increased whenever you added D.
 
-The old D weight approach was undesirable for the following reasons:
+Giới thiệu thêm về Feed Forward trong phiên bản 3.5
 
-    Conceptually, it was confusing. We were linking a factor that improved stick responsiveness to a factor that was supposed to dampen reactions. There were good reasons for this, but it sure complicated things.
+Phiên bản trước 3.5, giá trị Feed Forward được đưa vào cùng với D => và nó sẽ tăng lên bất cứ khi nào bạn thêm D.
 
-    Previously, when adding D to tune out wobble after quick stick inputs, there was a simultaneous increase in turn rate, so it was not possible to 'just add more D'. Now, when adding more D, all you get is... more D. So D can be tuned in the classical method of adding it to control P wobble much more easily.
+Cách tiếp cận trọng lượng D cũ là không mong muốn vì những lý do sau:
 
-    Previously, any change in D would change how much feed forward or stick responsiveness you got. Now they are entirely independent.
+Về mặt khái niệm, nó rất khó hiểu. Chúng tôi đã liên kết một yếu tố cải thiện khả năng phản ứng của thanh với một yếu tố được cho là làm giảm phản ứng. Có lý do chính đáng cho việc này, nhưng nó chắc chắn những điều phức tạp.
 
-We can now plot the Feed Forward and D elements independently in the Blackbox Log Viewer, showing exactly what D does, and how much D and FF contribute, independently, to pidSum. This simplifies blackbox-assisted tuning.
+Trước đây, khi thêm D để điều chỉnh lắc lư sau khi đầu vào nhanh chóng dính, có một sự gia tăng đồng thời trong tỷ lệ lần lượt, vì vậy nó không thể 'thêm nhiều D'. Bây giờ, khi thêm D nhiều hơn, tất cả những gì bạn nhận được là ... nhiều D. Vì vậy, D có thể được điều chỉnh theo phương pháp cổ điển => thêm D để có thể điều khiển P (lắc lư) dễ dàng hơn nhiều.
 
-Feed Forward requires RC smoothing to be enabled (the Filter method is best). Without RC smoothing, Feed Forward will generate spikes in the motor traces and to prevent this the firmware will disable Feed Forward on any channels not smoothed. So the default has been changed to enable smoothing on all channels (rc_interp_ch = RPYT).
+Trước đây, bất kỳ thay đổi nào trong D sẽ thay đổi  Feed Forward  hoặc thanh phản ứng bạn nhận được. Bây giờ họ hoàn toàn độc lập.
+
+Bây giờ chúng ta có thể vẽ các phần tử Feed Forward và D một cách độc lập trong nhật ký Blackbox, hiển thị chính xác những gì D làm, và bao nhiêu D và FF đóng góp, độc lập với pidSum. Điều này đơn giản hóa việc tuning.
+
+Feed Forward yêu cầu bật chế độ làm mượt RC (RC smoothing to be enabled). Nếu không có làm mịn RC, Feed Forward sẽ tạo ra gai trong các dấu vết động cơ và để ngăn chặn điều này firmware sẽ vô hiệu hóa Feed Forward trên bất kỳ kênh nào không bị nhòe. 
+
+*Vì vậy, mặc định đã được thay đổi để cho phép làm mịn trên tất cả các kênh (rc_interp_ch = RPYT).*
