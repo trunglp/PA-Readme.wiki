@@ -8,13 +8,13 @@
 Trong bài viết này sẽ đề cập đến những thay đổi sau:
  - Cải thiện về hiệu suất yaw
  - Cải thiện các mũi (nose up/down wobble) lắc lư khi thay đổi ga nhanh. 
- - Cho phép tập trung chỉnh sửa tiếng ồn 
+ - Cho phép tập trung chỉnh sửa tiếng ồn (noise)
 
 Phiên bản betaflight thích hợp với  "*Configurator 10.4*" và "*Log Viewer 3.2 or higher*"
 
-- Nếu bạn đã tùy chỉnh "D weight and transition", Các độ nhạy trên stick inputs  => có thể khác nhau. Bạn cần phải thay đổi giá trị "Feed Forward" và "Feed Forward Transition" để đối chiếu với cấu hình củ phiên bản của betaflight
+- Nếu ở các version trước bạn muốn tùy chỉnh "D weight and transition" để cải tiến độ nhạy trên stick inputs. Trong version này bạn cần phải thay đổi giá trị "Feed Forward" và "Feed Forward Transition" 
 
-- Giá trị mặc định của "Anti Gravity" là SMOOTH, và sẽ tốt hơn trước đó, nhưng nếu bạn không thích nó, bạn có thể quay trở lại với cách thức cũ
+- Giá trị mặc định của "Anti Gravity" là SMOOTH, và tham số này sẽ tốt hơn các phiên bản trước đó, nhưng nếu bạn không thích nó, bạn có thể quay trở lại với cách thức cũ
 
 - Bạn sẽ nhận được chức năng "dynamic notch" tốt hơn trước đây, Nhưng thực tế những cải thiện này đều cho một quad sạch, Các thiết lập thường được sửa đổi từ defaults.
 
@@ -34,18 +34,18 @@ set f_yaw = 60
 Allowed range: 0 - 2000
 #+END_EXAMPLE
 
-Giá trị mặc định (60) cho FF có thể so sánh với giá trị mặc định trước đó là 3.4.
+Giá trị mặc định là 60 cho FF có thể so sánh với giá trị mặc định trước đó là 3.4.
 **LƯU Ý: Cấu hình cài đặt D weight cũ của bạn sẽ bị mất, trong mỗi profile  PID, khi updating từ các phiên bản trước.**
 
 Cách tính Feed Forward giống như phương pháp D cũ,  
 * FF =  (D / 26) * D_Weight 
 
-trong đó D là giá trị PID 'D' , và D_Weight là giá trị thanh trược đơn vị (100 lần)   
+trong đó D là giá trị PID 'D' , và D_Weight là giá trị thanh trượt => đơn vị (100 lần)   
 hoặc gán chính xác giá trị dterm_setpoint_weight từ CLI.
 
 Ví dụ, nếu D của bạn là 26, và trọng lượng D của bạn trượt là 1.0, => FF tương đương sẽ là 100. 
 
-Nếu D của bạn là 52, và  "D weight" là 100 =>  FF là 200 trên mỗi trục trục đó. Yaw FF được bao phủ trên trục xuống.
+Nếu D của bạn là 52, và  "D weight" là 100 =>  FF là 200 trên mỗi trục. Yaw FF được bao phủ trên trục xuống.
 FF= (52/26) * 100 = 200 
 
 * Các hành vi của Feed Forward 
