@@ -33,6 +33,8 @@ Các thiết lập thông số bên trên để ngăn chặn bất kỳ các s�
 
 P là tỉ lệ độ lợi của bộ điều khiển. Tăng P làm cho bộ điều khiển phản ứng nhanh hơn, nhưng có thể dẫn đến dao động không mong muốn. Khi tinh chỉnh P xong nó sẽ giúp tinh tỉnh I được hiệu quả hơn
 
+
+
 ![influence p](https://user-images.githubusercontent.com/38026441/41448559-77965cba-7085-11e8-92d4-7962bd887312.png)
 
 **Sự ảnh hưởng của D (tên chính xác là đạo hàm)**
@@ -53,4 +55,32 @@ https://img.youtube.com/vi/nXfvbvimkaw/0.jpg)](https://www.youtube.com/watch?v=n
 [![Plasmatree PID Analyzer | SETUP & TUNING A QUAD ](
 https://img.youtube.com/vi/VNNf2LJEhHo/0.jpg)](https://www.youtube.com/watch?v=VNNf2LJEhHo "Plasmatree PID Analyzer | SETUP & TUNING A QUAD")
 
+=====================================================
+Cách thức để chúng ta tinh chỉnh PID bằng công cụ Plasmatree PID Analyzer.
+![pid_compensation_animated](https://user-images.githubusercontent.com/38026441/45274155-3b938e00-b4e0-11e8-8723-042fc587e338.gif)
+
+## Tuning P
+
+- Bước 1: Tìm giá trị cho P thích hợp
+
+Để tìm được giá trị P tốt nhất, chúng ta set giá trị I và D ở mức thấp từ 5 đến 10, và cấu hình P cho 2 trục Pitch và Roll lần đầu tiên là 20 (P= 20,30,40,50,60)
+
+- Bước 2: Chúng ta sẽ lấy mẫu dữ liệu cho P => bằng cách bay thử từ 20 đến 40 giây, chú ý phải cho bay tiến lùi, trước sau, lên xuống để dữ lấy mẫu được chính xác, không nên cho bay đứng yên một chổ.
+
+- Bước 3: Save file log từ blackbox => dùng tool "Plasmatree PID Analyzer"  để tạo biểu đồ
+
+![plasma_p-1024x902](https://user-images.githubusercontent.com/38026441/45275398-c6778700-b4e6-11e8-90c3-bbb02c538fc9.jpg)
+
+
+## Tuning I
+
+Sau khi chọn được P từ bước trên. Ta tiến hành tuning I, bằng cách thay đổi giá trị mỗi bước lặp lên 10 đơn vị
+I= 20,30,40,50,60
+
+![plasma_i-1024x902](https://user-images.githubusercontent.com/38026441/45275668-23c00800-b4e8-11e8-8adf-b326deb5960e.jpg)
+
+
+**Tăng giá trị của I sẽ làm phẳng đường cong đồ thị và có giá trị cường độ gần bằng 1**
+- Nếu bạn tăng I quá nhiều, đường cong đồ thị sẽ có nhiều gợn sóng
+- Nếu giá trị I quá ít, đường cong đồ thị sẽ đạt được giá trị gần bằng 1 trong đoạn 0.0 -> 0.1 và sẽ có xu hướng có giá trị cường độ thấp hơn sau đó.
 
