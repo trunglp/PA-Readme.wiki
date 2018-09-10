@@ -89,6 +89,10 @@ I= 20,30,40,50,60
 - Nếu bạn tăng I quá nhiều, đường cong đồ thị sẽ có nhiều gợn sóng
 - Nếu giá trị I quá ít, đường cong đồ thị sẽ đạt được giá trị gần bằng 1 trong đoạn 0.0 -> 0.1 và sẽ có xu hướng có giá trị cường độ thấp hơn sau đó.
 
+Kết quả cuối cùng khi chọn được kết quả tốt
+![plasma_final-1024x175](https://user-images.githubusercontent.com/38026441/45281573-71496e80-b502-11e8-9192-332d6c394098.jpg)
+
+
 
 # Nói tóm lại, 
 - Nếu chúng ta thấy biểu đồ của Plasmatree có điểm nhọn đầu đầu tiên lớn hơn > 1 => cần giảm P lại hoặc tăng D lên
