@@ -56,7 +56,8 @@ https://img.youtube.com/vi/nXfvbvimkaw/0.jpg)](https://www.youtube.com/watch?v=n
 https://img.youtube.com/vi/VNNf2LJEhHo/0.jpg)](https://www.youtube.com/watch?v=VNNf2LJEhHo "Plasmatree PID Analyzer | SETUP & TUNING A QUAD")
 
 =====================================================
-Cách thức để chúng ta tinh chỉnh PID bằng công cụ Plasmatree PID Analyzer.
+# Cách thức để chúng ta tinh chỉnh PID bằng công cụ Plasmatree PID Analyzer.
+
 ![pid_compensation_animated](https://user-images.githubusercontent.com/38026441/45274155-3b938e00-b4e0-11e8-8723-042fc587e338.gif)
 
 ## Tuning P
