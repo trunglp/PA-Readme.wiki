@@ -79,8 +79,18 @@ I= 20,30,40,50,60
 
 ![plasma_i-1024x902](https://user-images.githubusercontent.com/38026441/45275668-23c00800-b4e8-11e8-8adf-b326deb5960e.jpg)
 
+## Tuning D
+
+![plasma_d-1024x902](https://user-images.githubusercontent.com/38026441/45276662-c5962380-b4ed-11e8-8b3a-9a6bbe84389f.jpg)
+
 
 **Tăng giá trị của I sẽ làm phẳng đường cong đồ thị và có giá trị cường độ gần bằng 1**
 - Nếu bạn tăng I quá nhiều, đường cong đồ thị sẽ có nhiều gợn sóng
 - Nếu giá trị I quá ít, đường cong đồ thị sẽ đạt được giá trị gần bằng 1 trong đoạn 0.0 -> 0.1 và sẽ có xu hướng có giá trị cường độ thấp hơn sau đó.
 
+
+# Nói tóm lại, 
+- Nếu chúng ta thấy biểu đồ của Plasmatree quá điểm nhọn đầu quá lớn hơn > 1 => cần giảm P lại hoặc tăng D lên
+- Nếu bạn nhìn thấy trong biểu đồ có nhiều rợn sóng chúng ta cần phải tăng I lên 
+- Nếu bạn nhìn thấy biểu đồ nhỏ hơn < 1 => Thì ta cần giảm lại D hoặc tăng P lên 
+- Nên nhớ rằng nếu giá trị D quá cao sẽ làm cho motor quá nóng và hư 
