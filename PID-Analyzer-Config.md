@@ -91,7 +91,7 @@ I= 20,30,40,50,60
 
 
 # Nói tóm lại, 
-- Nếu chúng ta thấy biểu đồ của Plasmatree có iểm nhọn đầu đầu tiên lớn hơn > 1 => cần giảm P lại hoặc tăng D lên
+- Nếu chúng ta thấy biểu đồ của Plasmatree có điểm nhọn đầu đầu tiên lớn hơn > 1 => cần giảm P lại hoặc tăng D lên
 - Nếu bạn nhìn thấy trong biểu đồ có nhiều rợn sóng chúng ta cần phải tăng I lên 
 - Nếu bạn nhìn thấy biểu đồ nhỏ hơn < 1 => Thì ta cần giảm lại D hoặc tăng P lên 
 - Nên nhớ rằng nếu giá trị D quá cao sẽ làm cho motor quá nóng và hư 
