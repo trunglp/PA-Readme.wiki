@@ -46,6 +46,10 @@ Một khi D high có thể dẫn đến sự bất ổn và tạo ra dao động
 [![Plasmatree PID Analyzer | SETUP & TUNING A QUAD ](
 https://img.youtube.com/vi/nXfvbvimkaw/0.jpg)](https://www.youtube.com/watch?v=nXfvbvimkaw "Plasmatree PID Analyzer | SETUP & TUNING A QUAD")
 
+[![Plasmatree PID Analyzer 2 | SETUP & TUNING A QUAD ](
+https://img.youtube.com/vi/q39qjkdYW4g/0.jpg)](https://www.youtube.com/watch?v=q39qjkdYW4g "Plasmatree PID Analyzer 2| SETUP & TUNING A QUAD")
+
+
 [![Plasmatree PID Analyzer | SETUP & TUNING A QUAD ](
 https://img.youtube.com/vi/VNNf2LJEhHo/0.jpg)](https://www.youtube.com/watch?v=VNNf2LJEhHo "Plasmatree PID Analyzer | SETUP & TUNING A QUAD")
 
@@ -95,3 +99,54 @@ I= 20,30,40,50,60
 - Nếu bạn nhìn thấy trong biểu đồ có nhiều rợn sóng chúng ta cần phải tăng I lên 
 - Nếu bạn nhìn thấy biểu đồ nhỏ hơn < 1 => Thì ta cần giảm lại D hoặc tăng P lên 
 - Nên nhớ rằng nếu giá trị D quá cao sẽ làm cho motor quá nóng và hư 
+
+=============================================
+
+# Cách tuning PID sau cùng của tác giả Plasmatree 
+
+Setup giá trị P.I.D cho Roll và Pitch lần lượt là
+
+P=  15  
+I=  10  
+D=  5  
+
+Yaw để giá trị mặc định ( tăng thử  Yaw  P= 85)  
+Tuning lần lượt từ P => D => I
+
+# Tuning P
+
+### Low P
+
+![image](https://user-images.githubusercontent.com/38026441/45337704-9518bd00-b5b3-11e8-8bfe-89c176085359.png)
+
+### High P
+
+![image](https://user-images.githubusercontent.com/38026441/45337667-639ff180-b5b3-11e8-9b1b-09e3c62ebf11.png)
+
+### Good P
+
+![image](https://user-images.githubusercontent.com/38026441/45337770-e4f78400-b5b3-11e8-9b7e-db6afbf8b7c3.png)
+
+
+# Tuning D
+
+### Low D
+
+![image](https://user-images.githubusercontent.com/38026441/45337858-5afbeb00-b5b4-11e8-87a4-7cd119e6f212.png)
+
+### High D
+
+![image](https://user-images.githubusercontent.com/38026441/45337883-7e269a80-b5b4-11e8-91ed-63fa672da853.png)
+
+### Good D
+
+![image](https://user-images.githubusercontent.com/38026441/45337906-a31b0d80-b5b4-11e8-850b-acbe63fac26c.png)
+
+
+Over shoot  >  Lower  P/Raise  D  
+
+Vượt cao hơn đỉnh điểm >  Lower  P/Raise  D  
+giảm dao động quá mức >  Raise  P/Lower  D  
+Sự gập ghềnh sau khi rise  >  Raise  I  
+cao nguyên on rise  >  Lower  I
+mũ chóp bằng on rise => Giảm I
