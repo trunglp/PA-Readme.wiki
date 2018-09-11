@@ -143,10 +143,51 @@ Tuning lần lượt từ P => D => I
 ![image](https://user-images.githubusercontent.com/38026441/45337906-a31b0d80-b5b4-11e8-850b-acbe63fac26c.png)
 
 
-Over shoot  >  Lower  P/Raise  D  
 
-Vượt cao hơn đỉnh điểm >  Lower  P/Raise  D  
-giảm dao động quá mức >  Raise  P/Lower  D  
-Sự gập ghềnh sau khi rise  >  Raise  I  
-cao nguyên on rise  >  Lower  I
-mũ chóp bằng on rise => Giảm I
+# Final Tuning
+
+Formulas:  
+• (D1  /  P1)  x  P2  =  D2  
+• (P1  /  D1)  x  D2  =  P2
+
+===============================================
+# So sánh 
+
+### Trước khi tuning 
+
+![post-plasmatree](https://user-images.githubusercontent.com/38026441/45346067-57775c80-b5d2-11e8-9746-223e1cd8786f.png)
+
+### Sau khi tuning
+
+![pre-plasmatree](https://user-images.githubusercontent.com/38026441/45346113-7e359300-b5d2-11e8-8988-15fecb9305a1.png)
+
+## Các bước tìm P
+
+
+![log00001tmp_0_response](https://user-images.githubusercontent.com/38026441/45346272-fa2fdb00-b5d2-11e8-972e-fa1053f0b176.png)
+![log00002tmp_0_response](https://user-images.githubusercontent.com/38026441/45346278-fd2acb80-b5d2-11e8-83a4-f2a0cfd46a82.png)
+![log00003tmp_0_response](https://user-images.githubusercontent.com/38026441/45346283-0156e900-b5d3-11e8-933e-5ba9ecefc2ca.png)
+![log00004tmp_0_response](https://user-images.githubusercontent.com/38026441/45346287-0451d980-b5d3-11e8-906a-79991efb9862.png)
+![log00005tmp_0_response](https://user-images.githubusercontent.com/38026441/45346297-06b43380-b5d3-11e8-8f6b-32b5a1ac220b.png)
+![log00006tmp_0_response](https://user-images.githubusercontent.com/38026441/45346300-09168d80-b5d3-11e8-890f-7c61ee6b7c12.png)
+![log00007tmp_0_response](https://user-images.githubusercontent.com/38026441/45346304-0d42ab00-b5d3-11e8-9ca1-42464fadb58a.png)
+![log00008tmp_0_response](https://user-images.githubusercontent.com/38026441/45346310-103d9b80-b5d3-11e8-9686-e189639e12d3.png)
+
+
+
+## Các bước tìm D
+
+![log00001tmp_0_response](https://user-images.githubusercontent.com/38026441/45346491-8a6e2000-b5d3-11e8-9a89-f3cac27b16f2.png)
+![log00002tmp_0_response](https://user-images.githubusercontent.com/38026441/45346496-8d691080-b5d3-11e8-95b9-0190c8da40b0.png)
+![log00003tmp_0_response](https://user-images.githubusercontent.com/38026441/45346503-8fcb6a80-b5d3-11e8-8352-f267f134c2bc.png)
+![log00004tmp_0_response](https://user-images.githubusercontent.com/38026441/45346510-91952e00-b5d3-11e8-84a0-85c61f91c872.png)
+![log00005tmp_0_response](https://user-images.githubusercontent.com/38026441/45346516-9659e200-b5d3-11e8-997f-dcd4c7c22b6e.png)
+![log00006tmp_0_response](https://user-images.githubusercontent.com/38026441/45346519-9954d280-b5d3-11e8-880d-b5f85fd4e0a8.png)
+![log00007tmp_0_response](https://user-images.githubusercontent.com/38026441/45346527-9ce85980-b5d3-11e8-9172-7972db75faf1.png)
+![log00008tmp_0_response](https://user-images.githubusercontent.com/38026441/45346532-9f4ab380-b5d3-11e8-8fd9-c7fe34bf8e28.png)
+
+## Giá trị cuối cùng tìm được
+
+![log00001tmp_0_response](https://user-images.githubusercontent.com/38026441/45348957-3ca8e600-b5da-11e8-9b61-d1ad329becb2.png)
+![log00002tmp_0_response](https://user-images.githubusercontent.com/38026441/45348963-403c6d00-b5da-11e8-94e1-88f5ac7f4cea.png)
+![log00003tmp_0_response](https://user-images.githubusercontent.com/38026441/45348969-42063080-b5da-11e8-88d7-c1929273fb3d.png)
