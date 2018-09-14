@@ -1,6 +1,6 @@
-PID-Analyzer là một công cụ để phân tích tìm ra PID tối ưu, cách thực hiện dựa vào blackbox log để thu thập lấy mẫu
+PID-Analyzer là một công cụ để phân tích log tìm ra PID tối ưu, cách thực hiện dựa vào blackbox log để thu thập lấy mẫu
 
-Các thông số PID trong betaflight được cấu hình trong firmware, nó chịu ảnh hưởng vật lý bởi (motor, cánh, Pin, cách thiết kế, phân bố khối lượng,....) và chịu tác động ảnh hưởng từ gyro và bộ lọc. Khi chúng ta thay đổi  (motor, cánh, Pin, cách thiết kế, phân bố khối lượng,....) nó sẽ chịu ảnh hưởng đến các hành vi của máy bay.
+Giá trị PID trong betaflight nó chịu ảnh hưởng vật lý bởi (motor, cánh, Pin, cách thiết kế, phân bố khối lượng,....) và chịu tác động ảnh hưởng từ gyro và bộ lọc. Khi chúng ta thay đổi  (motor, cánh, Pin, cách thiết kế, phân bố khối lượng,....) nó sẽ tác động đến PID và gây ảnh hưởng đến các hành vi của máy bay.
 
 Đặc điểm của công cụ này giúp chúng ta tinh chỉnh PID 
 * Cho dù bạn sử dụng (acro, angle…) thì kết quả sẽ giống nhau
@@ -26,6 +26,14 @@ Thiết lập các thống số cài đặt ban đầu là:
 1. **dynamic_filter = ON**
 
 Các thiết lập thông số bên trên để ngăn chặn bất kỳ các sửa đổi liên quan đến đầu vào của tham số PID. Tuy nhiên, tôi khuyến khích bạn nên thay đổi các giá trị này sau khi chúng ta đã tìm được PID hợp lý
+
+
+**set debug_mode = gyro_scaled (Betaflight 3.4) or**
+
+**set debug_mode = notch (Betaflight 3.3 and earlier)**
+
+cấu hình log mở mức tần số cao để phân tích noise. Nó là rất quan trọng để thu thập được nhiều mẫu data.
+Giá trị tần số tốt nhất là 1/2 PID loop (VD: 8khz PID loop thì chúng ta ghi log khoảng 4Kkz)
 
 **(Sự ảnh hưởng của P )**
 
