@@ -1,6 +1,6 @@
 Beta75X Washout Tuning
 Nate Payne - Last Updated October 10th, 2018
-
+https://docs.google.com/document/d/1xlaGtkMGJUP1UwcJw1xqIG9TCuA0a7NtbvzOQrsN7hM/mobilebasic
 
 https://youtu.be/A7X_TiVdEBE
 
