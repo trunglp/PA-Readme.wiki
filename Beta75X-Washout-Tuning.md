@@ -10,36 +10,40 @@ WARNING - These settings are experimental. Use them at your own risk.
 
 What’s new in Version 2?
 
-    Enable “I Term Relax” (a new feature in Betaflight 3.5). Leave the “I Term Relax” options at their defaults. This helps to reduce i-term blowouts!
-    Lower the Yaw P to 65 and increase Feed Forward (another BF 3.5 feature) to 96/96/100 for roll/pitch/yaw (respectively). This preserves the same responsive feel but reduces oscillations!
-    Added a note about how bent props make this problem much worse.
+1. **Enable “I Term Relax” **(a new feature in Betaflight 3.5). Leave the “I Term Relax” options at their defaults. This helps to reduce i-term blowouts!
+1. Lower the **Yaw P to 65** and increase Feed Forward (another BF 3.5 feature) to 96/96/100 for roll/pitch/yaw (respectively). This preserves the same responsive feel but reduces oscillations!
+1. Added a note about how bent props make this problem much worse.
 
 These changes have been incorporated in the CLI listing (below).
 
 Huge thanks to Patrick Clarke for these updated suggestions!
 
-Introduction:
+## Introduction:
+
 I love 2S whoops like the Beta75X. They already fly great in most circumstances, especially if you come to understand their strengths and limitations. The biggest struggles come when pulling out of long dives, or loops. Whoops will sometimes “wash out” in these conditions, meaning they lose their grip on the air and tip, spin, or wobble unexpectedly. As far as I can tell, this has always been an issue with whoops and the Beta75X is no exception. In fact, the combination of weight, speed, KV, and prop area really seem to bring it out. Lately, I have been using a lot of my free time to investigate this topic, and learn as much as I can. I believe there are some specific things that CAN be improved, but we need your help with testing and feedback!
 
-Causes of Washouts:
+## Causes of Washouts:
 
 It is difficult to explain in writing why whoops wash out. It would be easier to show you. I hope to make some videos about it in the future, but that will take time and I want you to have as much information as possible now. The first thing to understand is that washouts have more than one cause. In my experience, the two most common are:
 
-    Low RPM Motor Stalls - Micro motors have high KV ratings. They are great at spinning fast, but they are actually relatively weak at low end torque. They are especially weak when first starting up. You will be in trouble any time a motor stops, even for a fraction of a second. There are a lot of forces acting on these props during high speed maneuvers. If the RPMs ever drop too low, then the motor is in danger of a complete stall. When this happens, Betaflight will try to compensate, but the attempt will fail because the motor will not be able to spin back up fast enough. If you see the camera tip up and to the side, then I believe that this is the most likely cause. Don’t forget that active braking can slow a prop almost instantly, but if the RPMs drop too low, then it may not be able to recover as quickly. This problem can be mitigated by increasing the startup power and idle speed, but most of the burden falls on the pilot (see below).
-    I-Term Blow Out - There is another issue that happens when the PID values (and especially the i-term) escalate too high and get clipped by limits inside Betaflight.
+1. **Low RPM Motor Stalls** - Micro motors have high KV ratings. They are great at spinning fast, but they are actually relatively weak at low end torque. They are especially weak when first starting up. You will be in trouble any time a motor stops, even for a fraction of a second. There are a lot of forces acting on these props during high speed maneuvers. If the RPMs ever drop too low, then the motor is in danger of a complete stall. When this happens, Betaflight will try to compensate, but the attempt will fail because the motor will not be able to spin back up fast enough. If you see the camera tip up and to the side, then I believe that this is the most likely cause. Don’t forget that active braking can slow a prop almost instantly, but if the RPMs drop too low, then it may not be able to recover as quickly. This problem can be mitigated by increasing the startup power and idle speed, but most of the burden falls on the pilot (see below).
+1. **I-Term Blow Out** - There is another issue that happens when the PID values (and especially the i-term) escalate too high and get clipped by limits inside Betaflight.
     This usually happens late in the maneuver while increasing throttle. For example, it might happen in a long arching dive, or near the end of a tall split-s maneuver. When it happens, it feels like everything is holding strong at first and then the quad just “lets go”. If the quad performs an unexpected yaw spin, then this is almost certainly the cause. To avoid this, we suggest maxing out the “pidsum” and “iterm” limits, reducing “antigravity”, and enabling “I Term Relax” (see blelow).
 
 BLHeli Settings To Test:
 
 ![pasted image 0](https://user-images.githubusercontent.com/38026441/47208215-71694380-d3b7-11e8-824d-ba2de42d5c3a.png)
 
-    Startup Power = 1.50
+
+1. **Startup Power = 1.50**
     This setting affects how much power the ESC can use when first starting the motor. It’s the kick that gets it going. Increasing this value can help the motor recover more quickly from a stall. It can also help ensure that all your motors spin up consistently when you arm.
 
-    WARNING: Increasing this value also increases the severity of power spikes. Use these settings at your own risk! In some cases, it can trigger a “death roll” (quad spinning rapidly out of control). It will be most likely to happen when entering or exiting a snappy roll (especially with very high rates). If you experience anything like that, then decrease this value and let us know.
-    Demag Compensation = High
+    **WARNING**: Increasing this value also increases the severity of power spikes. Use these settings at your own risk! In some cases, it can trigger a “death roll” (quad spinning rapidly out of control). It will be most likely to happen when entering or exiting a snappy roll (especially with very high rates). If you experience anything like that, then decrease this value and let us know.
+
+1. **Demag Compensation = High**
     Helps prevent desyncs, death spirals, and the like. Setting this value to “high” totally fixed it for me (despite the high “startup power”).
-    Motor Timing = Medium High
+
+1. **Motor Timing = Medium High**
     My understanding is the “Medium High” is a pretty good default for most quads. I believe the 75X ships with this value set to “High”. I have no concrete evidence as to which is better. But “Medium High” is what I have been running lately, so please use it for your testing as well.
 
 Betaflight Settings To Test:
