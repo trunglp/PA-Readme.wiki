@@ -50,6 +50,7 @@ Betaflight Settings To Test:
 Copy and paste the following commands to your Betaflight CLI window.
 Don’t forget to save and reboot.
 
+#+BEGIN_EXAMPLE
 feature -MOTOR_STOP
 feature ANTI_GRAVITY
 
@@ -109,6 +110,7 @@ set runaway_takeoff_prevention = ON
 set osd_throttle_pos = 2401
 
 save
+#+END_EXAMPLE
 
 Betaflight Notes:
 
