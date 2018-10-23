@@ -1,6 +1,6 @@
 * TPA  là viết tắt của Throttle PID Attenuation
 
-TPA có tác dụng làm giảm giá trị PID khi nhận được ga đầy đủ.
+TPA có tác dụng làm giảm giá trị PID khi nhận được ga đầy đủ => để loại bỏ các dao động
 Khi throttle đạt tới ngưỡng TPA threshold/breakpoint Nhằm loại bỏ các dao động nhanh 
 
 **TPA** =% giảm chấn sẽ xảy ra ở full throttle
@@ -15,3 +15,10 @@ Ví dụ: Với TPA = 50 (hoặc 0,5 trong GUI) và **tpa_breakpoint **= 1500 (p
 * Tại 1500 ga throttle , các PID sẽ bắt đầu được giảm dần.
 * Tại 3/4 ga (1750), PID được giảm khoảng 25% 
 * Ở ga đầy đủ (2000), toàn bộ bộ giảm chấn 50% trong TPA. 
+
+
+Tại sao phải sử dụng TPA ?
+
+Nếu bạn đang nhận được dao động bắt đầu khoảng 3/4 ga, hãy đặt tpa_breakpoint = 1750 hoặc thấp hơn, và sau đó từ từ tăng TPA cho đến khi dao động của bạn đã biến mất.
+Thông thường, bạn sẽ muốn tpa_breakpoint bắt đầu sớm hơn một chút trước khi các dao động xảy ra, do đó bạn sẽ muốn thử nghiệm với các giá trị để giảm / .
+
