@@ -1,6 +1,6 @@
 * TPA  là viết tắt của Throttle PID Attenuation
 
-TPA có tác dụng làm giảm giá trị PID khi nhận được ga đầy đủ => để loại bỏ các dao động.
+TPA có tác dụng làm giảm giá trị PID khi nhận được ga đầy đủ => để loại bỏ các dao động khi đủ ga.
 
 Khi throttle đạt tới ngưỡng TPA threshold/breakpoint Nhằm loại bỏ các dao động nhanh 
 
