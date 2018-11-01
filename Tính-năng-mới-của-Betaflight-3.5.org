@@ -114,7 +114,7 @@ Phiên bản 3.5 cải thiện các thuật toán và cho phép điều chỉnh 
 Sử dụng các giá trị mặc định vẫn giữ nguyên hành vi cũ.
 
 
-giá trị  dyn_notch_quality trong CLI là đặt "độ rộng" của bộ lọc notch => được phép di chuyển. Về mặt kỹ thuật, điều này chính là đặt giá trị đầu vào của hệ số bộ lọc Q.
+Tham số: *dyn_notch_quality* trong CLI là đặt "độ rộng" của bộ lọc notch => được phép di chuyển. 
 
 Giá trị cũ của dynamic notch Q và giá trị default hiện tại là 70 
 
@@ -122,8 +122,8 @@ Giá trị cũ của dynamic notch Q và giá trị default hiện tại là 70
 
 nếu set dyn_notch_quality = 5  nó sẽ mở băng thông lên đến khoảng từ 150 đến 600Hz. Điều này hoạt động thực sự tốt trên quads sạch với một đỉnh cao liên quan đến tốc độ động cơ được xác định chi phối mà chạy lên đến 600Hz.
 
-dyn_notch_width_percent => đặt độ rộng của dynamic notch. Nếu được đặt thành 20, có nghĩa là điểm nhấn sẽ là +/- 20% ở tần số trung tâm. Nếu ta set tần số trung tâm = 300, thì một một góc rộng 20% sẽ bao phủ phạm vi từ 240 đến 360.
-(300 x 0.2 = 60)
+*dyn_notch_width_percent => đặt độ rộng của dynamic notch. Nếu được đặt thành 20, có nghĩa là điểm nhấn sẽ là +/- 20% ở tần số trung tâm. Nếu ta set tần số trung tâm = 300, thì một một góc rộng 20% sẽ bao phủ phạm vi từ 240 đến 360. 
+ (300 x 0.2 = 60)* 
 
 *Giá trị mặc định hiện tại là 50%,* đó là khoảng độ rộng của bộ lọc động cũ. Giá trị này càng cao sẽ gây ra một notch rộng, dẫn đến việc gây ra nhiều chậm trễ
 
