@@ -1,3 +1,5 @@
+#+BEGIN_QUOTE
+
 # diff
 # Betaflight / OMNIBUS (OMNI) 3.3.0 Mar  2 2018 / 03:56:08 (177472b4f) MSP API: 1.37
 name GT65
@@ -678,3 +680,6 @@ set pitch_srate = 75
 set yaw_srate = 75
 set tpa_rate = 10
 set tpa_breakpoint = 1650
+
+
+#+END_QUOTE
