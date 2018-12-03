@@ -1,5 +1,5 @@
 # diff
-# Betaflight /) 3.3.0 Mar  2 2018 / 03:56:08 (177472b4f) MSP API: 1.37
+# Betaflight / OMNIBUS (OMNI) 3.3.0 Mar  2 2018 / 03:56:08 (177472b4f) MSP API: 1.37
 name GT65
 resource MOTOR 1 A03
 resource MOTOR 2 A02
