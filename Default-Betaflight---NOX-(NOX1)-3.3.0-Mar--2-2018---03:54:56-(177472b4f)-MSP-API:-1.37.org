@@ -1,9 +1,6 @@
-#+BEGIN_QUOTE
+#+BEGIN_EXAMPLE
+
 Entering CLI Mode, type 'exit' to return, or 'help'
-
-# version
-# Betaflight / NOX (NOX1) 3.3.0 Mar  2 2018 / 03:54:56 (177472b4f) MSP API: 1.37
-
 
 # version
 # Betaflight / NOX (NOX1) 3.3.0 Mar  2 2018 / 03:54:56 (177472b4f) MSP API: 1.37
@@ -106,7 +103,6 @@ resource PINIO 4 NONE
 mixer QUADX
 
 mmix reset
-
 
 # servo
 servo 0 1000 2000 1500 100 -1
@@ -687,4 +683,5 @@ set pitch_srate = 70
 set yaw_srate = 70
 set tpa_rate = 10
 set tpa_breakpoint = 1650
-#+END_QUOTE
+
+#+END_EXAMPLE
