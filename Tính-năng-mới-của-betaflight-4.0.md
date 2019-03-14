@@ -19,3 +19,24 @@
 **Cải thiện PID yaw**
 
 **Improved dynamic notch** được cải tiến đã được cải thiện để theo dõi và triệt tiêu tiếng ồn động cơ tốt hơn với độ trễ ít hơn, sử dụng hai rãnh hẹp, khoảng cách hẹp hơn
+
+## IMPORTANT NOTE: hãy setup version 4.0 ngay từ đầu, không được dán các giá trị cũ và CLI
+
+Absolute control được cải tiến và được bật lên mặc định có giá trị là 10
+
+Iterm_rotation mặc định bị tắt
+
+Giá trị PID có thay đổi chút
+
+################################################################
+Động cơ làm mát
+
+propwash được kiểm soát và cải thiện
+
+Một phong bì điều chỉnh rộng hơn trên nhiều quad
+
+Độ chính xác cao hơn trong lượt
+
+Cảm giác 'mượt mà' hơn và âm thanh sạch hơn cho động cơ
+
+
