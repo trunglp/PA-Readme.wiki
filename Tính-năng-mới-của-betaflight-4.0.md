@@ -40,4 +40,63 @@ Một phong bì điều chỉnh rộng hơn trên nhiều quad
 
 **Cảm giác 'mượt mà' hơn và âm thanh sạch hơn cho động cơ**
 
+# I'm a freestyle pilot, what should I paste into the CLI?
 
+The goal is smoothness. Using your old PID's is fine, set **D_MIN to about 75%** of your previous D value, or if starting from defaults, try:
+
+```wrap
+set dterm_lowpass2_type = PT1
+set dterm_lowpass2_hz = 200
+set feedforward_transition = 30
+set iterm_relax_type = gyro
+set iterm_relax_cutoff = 20
+set transient_throttle_limit = 15
+set i_pitch = 85
+set i_roll = 80
+set d_min_roll = 25
+set d_min_pitch = 28
+set d_min_boost_gain = 30
+set d_min_advance = 80
+set d_pitch = 38
+set d_roll = 30
+set tpa_rate = 50
+set tpa_breakpoint = 1500
+set tpa_mode = D
+set p_yaw = 35
+set i_yaw = 100
+set d_yaw = 0
+set f_yaw = 35
+set abs_control_gain = 10
+set iterm_rotation = OFF
+
+``` 
+
+# I'm more of a race pilot...
+
+Here the goal is responsiveness, lots of I, the least D possible to better handle bent props, with propwash and flip control of lesser importance.
+
+```wrap
+set dterm_lowpass2_type = BIQUAD
+set dterm_lowpass2_hz = 150
+set feedforward_transition = 0
+set iterm_relax_type = setpoint
+set iterm_relax_cutoff = 35
+set transient_throttle_limit = 10
+set i_pitch = 85
+set i_roll = 80
+set d_min_roll = 16
+set d_min_pitch = 18
+set d_min_boost_gain = 27
+set d_pitch = 28
+set d_roll = 30
+set tpa_rate = 75
+set tpa_breakpoint = 1400
+set tpa_mode = D
+set p_yaw = 30
+set i_yaw = 90
+set d_yaw = 0
+set f_yaw = 30
+set abs_control_gain = 0
+set iterm_rotation = OFF
+set thrust_linear = 0
+``` 
