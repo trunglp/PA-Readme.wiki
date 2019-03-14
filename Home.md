@@ -1,7 +1,1 @@
-Welcome to the PA-Readme wiki!
-têt
-
-ádfasf
-a
-ádas
-throttle limit
+Welcome to the LPTRUNG-Readme wiki!
