@@ -29,7 +29,8 @@ Iterm_rotation mặc định bị tắt
 Giá trị PID có thay đổi chút
 
 ################################################################
-Động cơ làm mát
+
+**Động cơ làm mát**
 
 propwash được kiểm soát và cải thiện
 
@@ -37,6 +38,6 @@ Một phong bì điều chỉnh rộng hơn trên nhiều quad
 
 Độ chính xác cao hơn trong lượt
 
-Cảm giác 'mượt mà' hơn và âm thanh sạch hơn cho động cơ
+**Cảm giác 'mượt mà' hơn và âm thanh sạch hơn cho động cơ**
 
 
