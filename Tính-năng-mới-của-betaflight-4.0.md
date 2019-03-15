@@ -127,3 +127,16 @@ set dyn_lpf_gyro_max_hz = 0
 **"Dynamic lowpass filtering" sẽ làm việc tốt nhất khi cấu hình tham số biquad**. duy nhất "dynamic biquad" sẽ cung cấp tất cả bộ lọc trước đó và cả static PT1 và 3.5 
 
 Khuyến khích nên để mặc định giá trị default trong "lowpass filtering in 4.0"
+
+# Dynamic D filtering
+
+D sẽ làm khuếch đại nhiễu tần số cao hơn, nhưng chúng ta cần càng nhiều D càng tốt để giúp kiểm soát các sự kiện không được kiểm soát =>  như overshoot và propwash. **Propwash xảy ra trong phạm vi khoảng 30-80hz trên một quad được điều chỉnh tốt**. Vì vậy, chúng ta cần càng nhiều D càng tốt lên đến 100hz
+
+Nhưng độ trễ trên D thực sự làm giảm hiệu quả của nó, vì vậy chúng tôi muốn độ trễ D càng ít nhất có thể. Đây gần như là một thử thách không thể!
+
+
+Sau khi mô phỏng, chúng tôi thấy rằng "default 4.0 biquad dynamic lowpass"  cung cấp kết quả tốt nhất. Chúng tôi lọc D khá khó khăn, với "dynamic biquad lowpass"  từ 150 - 250hz, và "static lowpass" thứ hai ở mức > 250hz. => Thiết lập này tối đa hóa D ở tần số propwash khoảng 40-80hz và làm suy yếu D cứng hơn điểm đó. **Đây là lý do motor mát mẽ ** ở versionbetaflight 4.0, mặc dù chức năng lọc con quay ít hơn. 
+
+**Bộ lọc D thứ 2 "second static D filter" nên setup PT1** vì nó hoạt động tốt và được ưa thích nếu quad khá sạch và không có nhiều nhiễu D tần số cao.
+
+**Bộ lọc D thứ 1 "dynamic D lowpass filter" nên đặt nó là biquad.**
