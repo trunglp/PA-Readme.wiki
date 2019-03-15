@@ -140,3 +140,20 @@ Sau khi mô phỏng, chúng tôi thấy rằng "default 4.0 biquad dynamic lowpa
 **Bộ lọc D thứ 2 "second static D filter" nên setup PT1** vì nó hoạt động tốt và được ưa thích nếu quad khá sạch và không có nhiều nhiễu D tần số cao.
 
 **Bộ lọc D thứ 1 "dynamic D lowpass filter" nên đặt nó là biquad.**
+
+# Integrated Yaw
+
+Setup
+
+Here are the CLI commands to enable it:
+
+```wrap
+set use_integrated_yaw=on
+set iterm_rotation=off
+set abs_control_gain=10
+set p_yaw=30
+set d_yaw=20
+set i_yaw=0
+set f_yaw=60
+
+``` 
