@@ -100,3 +100,30 @@ set abs_control_gain = 0
 set iterm_rotation = OFF
 set thrust_linear = 0
 ``` 
+
+# Enabling / disabling dynamic lowpass filtering
+
+Giá trị "dynamic lowpass filter" sẽ được cấu hình min và max và độc lập để thay thế bước "static gyro lowpass 1"
+
+Khi kích hoạt tính năng này nó **sẽ cài đặt đè lên giá trị "static lowpass 1 filter"**  "The static lowpass 2 filter" và "static notch filters"
+
+Chú ý: không phải tất cả các boards FC đều hỗ trợ tính năng này vì nó phụ thuộc vào bộ nhớ flash size. Để kiểm tra mạch FC có hỗ trợ tính năng này hay không chúng ta vào CLI gõ từ khóa **dyn_lpf_gyro_min_hz** xem nó có hiển thị kq là hỗ trợ và ngược lại
+
+Khi tính năng "Dynamic lowpass filtering" được kích hoạt thì => giá  trị "static lowpass 1 value" sẽ bị bỏ qua
+Khi "dynamic maximum"  lớn hơn "dynamic minimum" và khi "dynamic minimum" lớn hơn > 0 
+
+### VD: Bật tính năng của "dynamic lowpass filtering"
+
+set dyn_lpf_gyro_min_hz = 150
+
+set dyn_lpf_gyro_max_hz = 600
+
+### VD: Tắt tính năng của "dynamic lowpass filtering"
+
+set dyn_lpf_gyro_min_hz = 150
+
+set dyn_lpf_gyro_max_hz = 0
+
+**"Dynamic lowpass filtering" sẽ làm việc tốt nhất khi cấu hình tham số biquad**. duy nhất "dynamic biquad" sẽ cung cấp tất cả bộ lọc trước đó và cả static PT1 và 3.5 
+
+Khuyến khích nên để mặc định giá trị default trong "lowpass filtering in 4.0"
