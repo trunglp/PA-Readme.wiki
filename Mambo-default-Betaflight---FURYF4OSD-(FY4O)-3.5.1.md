@@ -1,3 +1,5 @@
+```wrap
+
 Entering CLI Mode, type 'exit' to return, or 'help'
 
 # dump
@@ -785,3 +787,5 @@ set tpa_rate = 10
 set tpa_breakpoint = 1650
 set throttle_limit_type = OFF
 set throttle_limit_percent = 100
+
+```
