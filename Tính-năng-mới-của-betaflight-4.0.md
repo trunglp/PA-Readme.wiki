@@ -1,6 +1,6 @@
 **RPM cho phép điều khiển nhiều bộ lọc động** "dynamic notch filtering"  hai chiều DSHOT => cải thiện motor noise, giảm trì hoãn bộ lọc "delay time"
 
-**Launch Control** => cho phép giữ một góc xác định chính xác "to hold a specified angle precisely"
+**Launch Control** => cho phép giữ một góc xác định chính xác "to hold a specified angle precisely" => áp dụng lúc chuẩn bị đua
 
 **D_min** tự động điều chỉnh tham số PID D  => theo chuyển động của thanh "stick movement"
 
