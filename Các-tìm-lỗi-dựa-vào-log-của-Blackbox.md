@@ -43,5 +43,16 @@ Triệu chứng: motor và esc sẽ bị nóng lúc hạ cánh
 Các đường thẳng trên D lúc nào phải kém hơn P
 
 
+### 6. Lỗi noise và bộ lọc filter
+
+Triệu chứng: tần số rung động cao trong lúc bay, Cánh bị rung rinh => Hậu quả motor và escs sẽ rất nóng lúc hạ cánh
+
+![image](https://user-images.githubusercontent.com/38026441/56192638-0db78e80-6059-11e9-8647-7e55ce87a1dc.png)
+
+Bạn thấy có nhiều rung động nhỏ liên tục trên đường PID_D. Các dao động nhỏ liên tục trên motor làm motor sẽ rất nóng, bạn sẽ không muốn thấy ở tần số cao như thế này. 
+
+Bạn cần thiết phải thay đổi **LPF  và Notch Filter**
+
+Các fix để loại bỏ các dao động ở mức cao này là tăng **dterm_lowpass** mỗi lần tăng 10 đơn vị để giảm noise
 
 
