@@ -12,3 +12,15 @@ Nhìn hình bạn thấy motor 1 khoảng 52% trong khi các motor khác chỉ k
 ![image](https://user-images.githubusercontent.com/38026441/56190644-d5ae4c80-6054-11e9-9c52-bbaa9b07591b.png)
 
 Các giải quyết, thử cali lại ESC, nếu không hết lỗi có thể motor hoặc esc hư
+
+### 2. Lỗi YAW not trim
+
+Motors quay chậm  khi ga được set ở mức cao, test armed trên mặt đất, Quadcopter liên tục drifts trong lúc bay.
+
+![image](https://user-images.githubusercontent.com/38026441/56191171-1195e180-6056-11e9-866d-b382821f6ae5.png)
+
+
+Bạn nhìn hình RC Command. Cột rcCommand(yaw) liên tục không ở giữa bị lệch khoảng 28 degrees/second. 
+
+cách xử lý trim lại TX yaw ở giữa 1500m trong trường hợp không fix được thì set điểm chết deadband
+
