@@ -18,8 +18,13 @@ Ví dụ: Với TPA = 50 (hoặc 0,5 trong GUI) và **tpa_breakpoint **= 1500 (p
 * Ở ga đầy đủ (2000), toàn bộ bộ giảm chấn 50% trong TPA. 
 
 
-Tại sao phải sử dụng TPA ?
+### Tại sao phải sử dụng TPA ?
 
 Nếu bạn đang nhận được dao động bắt đầu khoảng 3/4 ga, hãy đặt tpa_breakpoint = 1750 hoặc thấp hơn, và sau đó từ từ tăng TPA cho đến khi dao động của bạn đã biến mất.
 
 Thông thường, bạn sẽ muốn tpa_breakpoint bắt đầu sớm hơn một chút => trước khi các dao động xảy ra
+
+### Một số lời khuyên trên mạng
+
+tôi khuyên bạn nên đặt điểm dừng TPA xuống 1050 mặc dù nó giúp với MTO nếu bạn có chúng
+
