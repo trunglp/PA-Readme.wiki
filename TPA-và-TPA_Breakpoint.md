@@ -27,4 +27,6 @@ Thông thường, bạn sẽ muốn tpa_breakpoint bắt đầu sớm hơn một
 ### Một số lời khuyên trên mạng
 
 tôi khuyên bạn nên đặt điểm dừng TPA xuống 1050 mặc dù nó giúp với MTO nếu bạn có chúng
+i do recommend setting the TPA breakpoint down to 1050 though as it helps with MTO if your having them
+https://github.com/betaflight/betaflight/issues/6556#issuecomment-413096386
 
