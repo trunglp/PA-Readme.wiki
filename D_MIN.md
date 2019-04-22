@@ -12,3 +12,6 @@ Khắc phục nhược điểm luôn luôn cấp nhiều D khi không cần thi�
 * "prop wash" sẽ lớn
 * overshoot and bounce-back sẽ lớn
 * P dao động xung quanh khi di chuyển nhanh, do thiếu giảm xóc khi P cao
+
+
+Mục đích của d_min là để có được điều tốt nhất của cả hai: =>  tức là D thấp khi bay trơn tru ở tốc độ thấp, D cao hơn khi cần làm giảm độ overshoots hoặc xử lý  prop wash
