@@ -2,8 +2,13 @@ D_MIN nhằm cân chỉnh động D, nó sẽ cung cấp D ở mức thấp khi 
 
 Khắc phục nhược điểm luôn luôn cấp nhiều D khi không cần thiết 
 
-**Nếu Lượng D thấp hơn bình thường trong chuyến bay sẽ mang lại những lợi thế sau:**
+**Nếu Lượng D thấp hơn bình thường trong chuyến bay sẽ mang lại những ưu điểm:**
 * ít tiếng ồn noise, động cơ mát
 * Dấu vết động cơ sạch hơn khi ở ga đầy đủ
 * Cải thiện khả năng phản ứng nhanh khi điều khiển nhanh (với đầu vào nhanh)
-* D liên quan đến dao động và áp bức lúc khởi động (arming ) thì khi xảy ra
+* D liên quan đến dao động và áp bức lúc khởi động (arming ) thì ít khi xảy ra
+
+**Tuy nhiên nếu D ít sẽ có những nhược điểm như sau:**
+* "prop wash" sẽ lớn
+* overshoot and bounce-back sẽ lớn
+* P dao động xung quanh khi di chuyển nhanh, do thiếu giảm xóc khi P cao
