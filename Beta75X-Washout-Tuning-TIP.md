@@ -118,10 +118,10 @@ I believe I can explain why whoops have problems in high speed turns and why swi
 
 ## Other Factors That Might Affect Washouts:
 
-* Weight - Reducing the weight always helps. My original 2S whoop was 7g lighter than the Beta75X!
-* Prop Load - In theory, props with fewer blades or less pitch should be less likely to stall. That’s because they are easier for the motor to spin, and because you will naturally run them at higher RPMs. It’s a theory, but I have not had time to test it.
-* Prop Condition - We have observed that you are much more likely to get washouts if the quad is running rough because of a bad motor or damaged prop. Be sure to check those things if you ever experience an increase in washouts.
-* Battery Sag - If you do a huge move and your voltage sags way down, then the effectiveness of your motors will be reduced. Try to give your battery a few seconds to recover, or just get better batteries.
+* **Weight** - Reducing the weight always helps. My original 2S whoop was 7g lighter than the Beta75X!
+* **Prop Load** - In theory, props with fewer blades or less pitch should be less likely to stall. That’s because they are easier for the motor to spin, and because you will naturally run them at higher RPMs. It’s a theory, but I have not had time to test it.
+* **Prop Condition** - We have observed that you are much more likely to get washouts if the quad is running rough because of a bad motor or damaged prop. Be sure to check those things if you ever experience an increase in washouts.
+* **Battery Sag** - If you do a huge move and your voltage sags way down, then the effectiveness of your motors will be reduced. Try to give your battery a few seconds to recover, or just get better batteries.
 
 ## How To Test:
 
