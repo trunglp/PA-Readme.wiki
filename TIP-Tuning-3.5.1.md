@@ -227,6 +227,6 @@ set roll_srate = 34
 set pitch_srate = 32
 set yaw_srate = 34
 set tpa_rate = 39
-**set tpa_breakpoint = 1300**
+set tpa_breakpoint = 1300
 
 ```
