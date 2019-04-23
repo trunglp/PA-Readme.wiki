@@ -232,3 +232,123 @@ set tpa_rate = 39
 set tpa_breakpoint = 1300
 
 ```
+
+##########GTR-249HD+-BF3.5.1-2.5inch (Tmotor version)###################
+
+```wrap
+
+# diff
+
+# version
+# Betaflight / FURYF4OSD (FY4O) 3.5.1 Sep  8 2018 / 05:21:25 (d9fb5ca13) MSP API: 1.40
+
+board_name FURYF4OSD
+manufacturer_id 
+
+# name
+name DIATONE
+
+# resources
+
+# mixer
+
+# servo
+
+# servo mix
+
+
+# feature
+feature INFLIGHT_ACC_CAL
+feature AIRMODE
+
+# beeper
+
+# beacon
+beacon RX_LOST
+beacon RX_SET
+
+# map
+
+# serial
+serial 2 8192 115200 57600 0 115200
+
+# led
+
+# color
+
+# mode_color
+
+# aux
+aux 0 0 0 1950 2100 0 0
+
+# adjrange
+
+# rxrange
+
+# vtx
+
+# rxfail
+
+# master
+ÒÔ  set gyro_lowpass_hz = 90
+
+set gyro_lowpass2_hz = 280
+set dyn_notch_quality = 5
+set acc_calibration = -71,24,11
+set dshot_idle_value = 1000
+set motor_pwm_protocol = DSHOT600
+set vbat_max_cell_voltage = 45
+set current_meter = ADC
+set ibata_scale = 275
+set small_angle = 180
+set pid_process_denom = 1
+set osd_warn_core_temp = OFF
+set osd_cap_alarm = 500
+set osd_vbat_pos = 2433
+set osd_tim_2_pos = 2455
+set osd_vtx_channel_pos = 2423
+set osd_current_pos = 233
+set osd_mah_drawn_pos = 2444
+set osd_craft_name_pos = 2102
+set osd_pidrate_profile_pos = 409
+set osd_warnings_pos = 329
+set osd_avg_cell_voltage_pos = 2401
+set vtx_band = 5
+set vtx_channel = 3
+set vtx_freq = 5732
+
+# profile
+profile 0
+
+set pid_process_denom = 1
+set feedforward_transition = 50
+set iterm_relax = RPY
+set throttle_boost = 12
+set p_pitch = 37
+set i_pitch = 50
+set d_pitch = 27
+set p_roll = 31
+set i_roll = 45
+set d_roll = 25
+set p_yaw = 50
+set i_yaw = 45
+set f_yaw = 60
+set tpa_rate = 45
+set tpa_breakpoint = 1150
+
+# rateprofile
+rateprofile 0
+
+set thr_mid = 100
+set roll_rc_rate = 114
+set pitch_rc_rate = 114
+set yaw_rc_rate = 111
+set roll_srate = 79
+set pitch_srate = 76
+set yaw_srate = 82
+set tpa_rate = 50
+set tpa_breakpoint = 1450
+
+save
+
+```
