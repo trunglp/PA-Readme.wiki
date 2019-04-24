@@ -14,3 +14,11 @@ What is Looptime?
 * A loop that takes 1 second = 1 cycle per second = 1Hz
 * A loop that takes 1ms (0.001 second) = 1KHz
 
+when PID loop is running at 1KHz (1 thousand times a second), the looptime would be 1ms (1000us).
+
+* 1000us = 1khz
+* 500us = 2khz
+* 250us = 4khz
+* 125us = 8khz
+
+
