@@ -22,3 +22,16 @@ when PID loop is running at 1KHz (1 thousand times a second), the looptime would
 * 125us = 8khz
 
 
+Here is a table that shows how much latency is caused by different Gyro LPF frequency.
+
+```wrap
+Gyro LPF 	Delay
+256Hz 	 	0.98ms
+188Hz 	 	1.98ms
+98Hz 	 	2.8ms
+42Hz 	 	4.8ms
+20Hz 	 	8.3ms
+10Hz 	 	13.4ms
+5Hz 	 	18.6ms
+
+```
