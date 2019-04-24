@@ -55,4 +55,8 @@ Bạn cần thiết phải thay đổi **LPF  và Notch Filter**
 
 Các fix để loại bỏ các dao động ở mức cao này là tăng **dterm_lowpass** mỗi lần tăng 10 đơn vị để giảm noise
 
+### 7. so sánh D_MIN = OFF  và D_MIN = ON
+
+![image](https://user-images.githubusercontent.com/38026441/56648062-cb233100-66ac-11e9-9963-300da2b5e0cf.png)
+
 
