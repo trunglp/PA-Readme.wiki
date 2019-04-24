@@ -57,6 +57,8 @@ Các fix để loại bỏ các dao động ở mức cao này là tăng **dterm
 
 ### 7. so sánh D_MIN = OFF  và D_MIN = ON
 
+nếu D_min = On nhìn log ta thấy nó bay mịn hơn
+
 ![image](https://user-images.githubusercontent.com/38026441/56648062-cb233100-66ac-11e9-9963-300da2b5e0cf.png)
 
 
