@@ -4,4 +4,4 @@
 * [Dynamic lowpass filtering](https://github.com/trunglp/PA-Readme/wiki/Dynamic-lowpass-filtering)
 * Betaflight 3.5
 
-## Betaflight 3.5
+## Tuning Betaflight 4.x
