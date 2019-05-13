@@ -9,7 +9,7 @@
 
 ## Tuning Betaflight 4.x
 
-* [PID Tuning 3.5.x]
+* [PID Diatone-GT-R349-Betaflight-4.0](https://github.com/trunglp/PA-Readme/wiki/Diatone-GT-R349---Betaflight-4.0-PID-Tune)
 
 ## Tuning Betaflight 3.5.x
 
