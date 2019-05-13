@@ -5,3 +5,9 @@
 * Betaflight 3.5
 
 ## Tuning Betaflight 4.x
+
+* [PID Tuning 3.5.x]
+
+## Tuning Betaflight 3.5.x
+
+* [PID Tuning 3.5.x](https://github.com/trunglp/PA-Readme/wiki/PIP-Tuning-3.5.x)
