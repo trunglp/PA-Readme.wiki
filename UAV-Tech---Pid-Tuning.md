@@ -14,4 +14,25 @@ Before leaving this step, it is critical to have a filter setup that gives you t
 
 ### Step #2:
 
-Tune the PID Controller: Paste the below into the CLI.  This will turn off all the BetaFlight advance PID  controller  features (features to push the PID controller beyond basic limitations). Once pasted, do a flight with lots of flips and rolls (Line-of-Sightor FPV) and keep increasing D-gains (or lower P-gains) until you do NOT have ANY bounce back after a sharp (full stick) flip or roll.Keep D-gains in the 30’s or lower.  If you keep raising D-gains  and  are  at  the  upper 30’svalues  and still  have  bounce back, switch to lowering your P-gains instead. CLI commands to paste and save before completing Step #2:
+Tune the PID Controller: Paste the below into the CLI.  This will turn off all the BetaFlight advance PID  controller  features (features to push the PID controller beyond basic limitations). Once pasted, do a flight with lots of flips and rolls (Line-of-Sightor FPV) and keep increasing D-gains (or lower P-gains) until you do NOT have ANY bounce back after a sharp (full stick) flip or roll.Keep D-gains in the 30’s or lower.  If you keep raising D-gains  and  are  at  the  upper 30’s values  and still  have  bounce back, switch to lowering your P-gains instead. CLI commands to paste and save before completing Step #2:
+
+```wrap
+#PID Gains Settings
+
+set vbat_pid_gain = ON
+set anti_gravity_gain = 10000
+set f_pitch = 0
+set f_roll = 0
+set f_yaw = 0
+set d_min_pitch = 0
+set d_min_roll = 0
+
+#PID Controller Settings
+
+set feedforward_transition = 0
+set abs_control_gain = 0
+set use_integrated_yaw = OFF
+set iterm_relax_type = GYRO
+set iterm_relax_cutoff = 11
+
+```
