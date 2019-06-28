@@ -14,3 +14,7 @@
 ## Tuning Betaflight 3.5.x
 
 * [PID Tuning 3.5.x](https://github.com/trunglp/PA-Readme/wiki/PIP-Tuning-3.5.x)
+
+## Fix Error
+* [Cách Nhìn lỗi trên blackbox](https://github.com/trunglp/PA-Readme/wiki/2.-C%C3%A1ch-t%C3%ACm-l%E1%BB%97i-d%E1%BB%B1a-v%C3%A0o-log-c%E1%BB%A7a-Blackbox)
+
