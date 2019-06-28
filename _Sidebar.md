@@ -17,4 +17,5 @@
 
 ## Fix Error
 * [Cách Nhìn lỗi trên blackbox](https://github.com/trunglp/PA-Readme/wiki/2.-C%C3%A1ch-t%C3%ACm-l%E1%BB%97i-d%E1%BB%B1a-v%C3%A0o-log-c%E1%BB%A7a-Blackbox)
+* [Các lỗi cơ bản](https://github.com/trunglp/PA-Readme/wiki/--C%C3%A1c-ki%E1%BB%83m-tra-l%E1%BB%97i-c%C6%A1-b%E1%BA%A3n)
 
